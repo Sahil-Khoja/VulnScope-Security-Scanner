@@ -1,0 +1,14 @@
+VULNERABILITY SCAN REPORT
+============================================================
+
+{
+    "scan_time": "2026-06-21 16:13:02.686358",
+    "target": "127.0..1",
+    "host_info": {
+        "ip": "127.0..1",
+        "hostname": "Unknown",
+        "active": false
+    },
+    "services": [],
+    "vulnerabilities": []
+}
